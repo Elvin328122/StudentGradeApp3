@@ -8,6 +8,8 @@ import java.util.Scanner;
 
 public class Main {
 
+
+
     /**
      * Metode utama program.
      * Program ini menghitung nilai akhir mahasiswa, menentukan kelulusan,
