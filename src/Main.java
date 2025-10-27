@@ -24,11 +24,25 @@ public class Main {
         int nilai = input.nextInt();
 
         String hasil = cekKelulusan(nilai);
+        String huruf = konversiHuruf(nilai);
 
         System.out.println("\n=== HASIL NILAI ===");
         System.out.println("Nama  : " + nama);
         System.out.println("Nilai : " + nilai);
         System.out.println("Status: " + hasil);
+        System.out.println("Huruf Mutu: " + huruf);
+    }
+        /**
+         * Mengonversi nilai angka menjadi huruf mutu.
+         * @param nilai nilai ujian akhir
+         * @return huruf mutu (A, B, C, D, E)
+         */
+    public static String konversiHuruf(int nilai) {
+        if (nilai >= 85) return "A";
+        else if (nilai >= 70) return "B";
+        else if (nilai >= 60) return "C";
+        else if (nilai >= 50) return "D";
+        else return "E";
     }
 
     /**
